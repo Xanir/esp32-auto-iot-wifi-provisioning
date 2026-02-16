@@ -1,0 +1,3 @@
+dependencies:
+  # Use the Espressif cJSON managed component from the registry
+  espressif/cjson: "*"
